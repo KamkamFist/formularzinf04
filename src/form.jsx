@@ -3,7 +3,7 @@ function form(){
     function wyslij(e){
         const tytul = e.get("title")
         const gatunek = e.get("genre")
-        console.log("{tytul: " + tytul + ", gatunek: " + gatunek + "}")
+        console.log("tytul: " + tytul + ", rodzaj: " + gatunek)
     }
     return(
         <>
